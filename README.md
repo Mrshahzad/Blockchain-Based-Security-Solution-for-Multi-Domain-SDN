@@ -11,7 +11,7 @@ This work is a core component of ongoing PhD research focusing on **Blockchain-B
 ## Key Contributions & Features
 Traditional SDN defense mechanisms rely on static cryptographic authorizations or flat consensus models, which introduce severe performance bottlenecks and fail to monitor real-time operational integrity. This framework introduces:
 
-* **Hierarchical Optimized PBFT (HOPBFT):** A two-layer consensus mechanism combining intra-domain leader selection (Raft) with inter-domain Byzantine agreement (PBFT) to maintain strictly linear ($O(N)$) communication overhead.
+* **Hierarchical Optimized PBFT (HOPBFT):** A two-layer consensus mechanism combining intra-domain leader selection (Raft) with inter-domain Byzantine agreement (PBFT) to maintain strictly linear () communication overhead.
 * **Dual-Phase Controller Authentication:** A trust-aware mechanism that bypasses global consensus for verified, rejoining nodes, reducing authentication latency by up to 75%.
 * **Dynamic Trust Management:** A decentralized smart contract system that continuously evaluates controller behavior, applying mathematical rewards and penalties ($\Delta$ Score) based on real-time flow validation.
 * **Automated Hijack Mitigation:** A deviation-based anomaly detection model that identifies malicious flow injections, achieving 96.78% detection accuracy and automatically quarantining compromised controllers in under 1.2 seconds.
